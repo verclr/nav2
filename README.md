@@ -64,47 +64,6 @@ cp wrangler.toml.example wrangler.toml
 npm run dev
 ```
 
-## 🧩 浏览器扩展
-
-**商店下载**：
-- [Edge 扩展](https://microsoftedge.microsoft.com/addons/detail/hepnnmnggonihfpkgcpengcaghlmjpkl)
-- [Firefox 扩展](https://addons.mozilla.org/en-US/firefox/addon/%E4%B9%A6%E7%AD%BE%E7%AE%A1%E7%90%86%E5%8A%A9%E6%89%8B-bookmark-manager/)
-
-**手动安装**：
-在 [Releases](https://github.com/deerwan/nav/releases) 下载扩展：
-- Chrome/Edge/Brave: `bookmark-manager-chromium.zip`
-- Firefox: `bookmark-manager-firefox.zip`
-
-安装后配置服务器地址和管理员账号即可使用。
-
-## 📖 更多信息
-
-- 📺 [视频教程](https://www.bilibili.com/video/BV1zR2MB6EnW/)
-- 📦 [GitHub 仓库](https://github.com/deerwan/nav)
-
-## 💰 请喝咖啡
-
-如果这个项目对你有帮助，欢迎赞助支持！
-
-<table>
-  <tr>
-    <td align="center">
-      <strong>微信</strong><br>
-      <img src="images/zsm.jpeg" alt="微信" width="200">
-    </td>
-    <td align="center">
-      <strong>支付宝</strong><br>
-      <img src="images/zfb.JPG" alt="支付宝" width="200">
-    </td>
-    <td align="center">
-      <strong>红包码</strong><br>
-      <img src="images/hbm.PNG" alt="红包码" width="200">
-    </td>
-  </tr>
-</table>
-
-☕ [查看咖啡列表](https://lllh.de/sponsor/) - 感谢所有支持者！
-
 ## 📝 许可证
 
 Apache License 2.0
